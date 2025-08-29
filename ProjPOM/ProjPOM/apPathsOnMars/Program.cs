@@ -1,0 +1,28 @@
+﻿//Edvaldo Gabriel Gonçalves - 23125
+//João Pedro Valderrama - 23140
+
+
+//Arquivo principal
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace apCaminhosEmMarte
+{
+  internal static class Program
+  {
+    /// <summary>
+    /// Ponto de entrada principal para o aplicativo.
+    /// </summary>
+    [STAThread]
+    static void Main()
+    {
+      Application.EnableVisualStyles();
+      Application.SetCompatibleTextRenderingDefault(false);
+      Application.Run(new FrmCaminhos());
+    }
+  }
+}
